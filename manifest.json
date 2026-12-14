@@ -1,0 +1,18 @@
+{
+  "name": "Gestion Locative",
+  "short_name": "Gestion Loc.",
+  "description": "Suivi des loyers, charges et quittances sur PC et iPhone",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f7fa",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
